@@ -1,4 +1,4 @@
 # Welcome to the JamesTech wiki!
 
- consul Setup Guider
+ [Consul Setup Guider]（https://github.com/tangmili/JamesTech/wiki/Consul--Setup-guide）
   

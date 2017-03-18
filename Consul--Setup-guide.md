@@ -92,17 +92,17 @@ a) bind_addr - replace with the server's own address
 
    b) encrypt - "consul keygen" 生成, 在所有consul server/client上必须一致
 
-4. 服务启动(server)
+6. 服务启动(server)
 ```json
   su consul
   consul agent -config-dir /etc/consul.d/server
 ```
-5. 服务启动(client)
+7. 服务启动(client)
 ```json
   su consul
   consul agent -config-dir /etc/consul.d/client
 ```
-6. web-ui
+8. web-ui
 ```json
   su consul
   consul agent -ui -config-dir /etc/consul.d/client

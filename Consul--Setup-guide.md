@@ -14,6 +14,7 @@ web-ui安装节点(1个):
 1. 下载以及安装(linux 64bit) 
 ```shell
     wget -c https://releases.hashicorp.com/consul/0.7.5/consul_0.7.5_linux_amd64.zip
+    wget -c https://releases.hashicorp.com/consul/0.9.3/consul_0.9.3_linux_amd64.zip
     wget -c https://releases.hashicorp.com/consul/1.0.0/consul_1.0.0_darwin_amd64.zip
     wget -c https://releases.hashicorp.com/consul/1.0.0/consul_1.0.0_linux_amd64.zip
    
